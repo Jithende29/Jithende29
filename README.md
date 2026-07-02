@@ -1,16 +1,18 @@
-## Hi there 👋
+# 💫 About Me:
+Building products where technology meets business<br><br>Hi, I'm Jithender <br><br>I'm a 4th-year undergraduate student passionate about building technology that creates real-world impact. I enjoy combining software engineering, data-driven decision-making, and product thinking  to develop solutions that are scalable, user-focused, and meaningful.<br><br>I believe the best products are built by understanding both technology and business, which is why I'm continuously exploring software development, business analytics, data science, and product management alongside emerging technologies like AI.<br><br> Areas of Interest<br><br> Artificial Intelligence & Machine Learning<br> Business Analytics<br> Data Science & Data Analytics<br> Product Management<br> System Design<br> Automation & Developer Tools<br> Open Source Contributions<br><br> Open to Collaborate<br><br>I'm always interested in collaborating on:<br><br>* Full Stack & Backend Projects<br>* AI/ML Applications<br>* Business Analytics Dashboards<br>* Data Science & Visualization Projects<br>* Product Development & MVPs<br>* Startup Ideas<br>* Open Source Projects<br>* Research & Innovation<br>* Hackathons and Technical Competitions<br><br>I enjoy working in cross-functional teams where developers, designers, analysts, and product thinkers come together to solve meaningful problems.<br><br> Currently Learning<br><br>* Data Analytics & Visualization<br>* Machine Learning & Generative AI<br>* Product Strategy & Product Management<br>* Business Intelligence<br>* System Design & Scalable Architecture<br><br> Career Vision<br><br>I'm working towards becoming a versatile technology professional who can bridge the gap between engineering, data, business, and product strategy. My goal is to build products that are technically strong, data-informed, and deliver exceptional user experiences.<br><br> Let's Build Together<br><br>I'm always open to collaborating with students, developers, startups, researchers, and product teams on innovative ideas. Whether it's building software, analyzing data, launching a product, contributing to open source, or participating in hackathons, I'd love to connect and create something impactful together.<br>
 
-<!--
-**Jithende29/Jithende29** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@JITHENDER J ) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jithender.j2023csbs@sece.ac.in) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=jithende29&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=jithende29&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=jithende29&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+---
+[![](https://komarev.com/ghpvc/?username=jithende29&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
